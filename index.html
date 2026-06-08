@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tara Loren Villalongja | Executive Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@200;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: '#1b3a2a',
+                        mocha: '#7d6b63',
+                        cream: '#f4f1ea'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Montserrat', sans-serif; background-color: #f4f1ea; color: #1b3a2a; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+        .bg-gradient-elegant { background: linear-gradient(135deg, #f4f1ea 0%, #e5e1d6 100%); }
+        .fade-in { animation: fadeIn 1s ease-out forwards; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+
+    <header class="fixed w-full z-50 bg-cream/90 backdrop-blur-md border-b border-forest/10 transition-all duration-300">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="w-16 h-16 transition-transform hover:scale-105 duration-300">
+                <img src="e8e96154-47dc-4434-8e45-314c4d7ff5d5.png" alt="Logo" class="w-full h-full object-contain">
+            </div>
+            <div class="space-x-8 text-[10px] font-bold uppercase tracking-[0.2em] text-forest">
+                <a href="#about" class="hover:text-mocha transition">About</a>
+                <a href="#testimonials" class="hover:text-mocha transition">Testimonials</a>
+                <a href="#contact" class="border border-forest px-6 py-2 hover:bg-forest hover:text-white transition duration-300">Connect</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="pt-48 pb-24 px-6 bg-gradient-elegant fade-in">
+            <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-left">
+                    <h2 class="text-5xl md:text-7xl font-black text-forest leading-[0.9] mb-10 tracking-tight">Streamlining your Chaos, Accelerating your growth.</h2>
+                    <h1 class="text-3xl font-light text-forest mb-6 tracking-[0.1em] uppercase">Tara Loren Villalongja</h1>
+                    <p class="text-forest/70 text-sm font-semibold tracking-[0.3em] uppercase mb-8 border-l-2 border-mocha pl-4">Virtual Professional & Influence and Communications Specialist</p>
+                    <p class="text-forest text-lg leading-relaxed mb-10 max-w-lg font-light italic">Streamlining operations and elevating communication for ambitious global teams and growing businesses.</p>
+                    <a href="#contact" class="bg-forest text-white px-12 py-5 font-bold uppercase tracking-widest text-xs hover:bg-mocha transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-1 inline-block">Collaborate With Me</a>
+                </div>
+                
+                <div class="flex justify-center lg:justify-end">
+                    <img src="60af0568-8929-46e4-ab3a-de7b9195a838.jpeg" 
+                         alt="Portrait" class="w-full max-w-lg h-[600px] object-cover shadow-2xl transition-transform duration-500 hover:scale-[1.02]">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-32 px-6 bg-forest text-cream fade-in">
+            <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-20">
+                <div class="w-full md:w-2/5">
+                    <img src="60af0568-8929-46e4-ab3a-de7b9195a838.jpeg" 
+                         alt="Tara" class="w-full aspect-[3/4] object-cover border-4 border-mocha shadow-xl">
+                </div>
+                <div class="w-full md:w-3/5 space-y-8">
+                    <h3 class="text-6xl font-bold text-mocha">The Art of Orchestration</h3>
+                    <p class="text-cream/80 text-xl leading-loose font-light italic">
+                        "I believe that true influence is born from the perfect synthesis of structure and spirit. I do not merely support your business—I refine its heartbeat. By meticulously untangling complex operational webs and injecting high-level strategic communication, I empower visionaries to scale without the weight of administrative friction. My work is dedicated to ensuring your message is as refined as your results."
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="py-24 px-6 bg-cream text-forest fade-in">
+            <div class="max-w-6xl mx-auto">
+                <h3 class="text-5xl font-bold text-center mb-16 uppercase tracking-tighter">Client Success Stories</h3>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 border border-forest/10 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-2 italic text-sm leading-relaxed">
+                        <p class="mb-6">“Tara completely transformed the way I manage my business operations. From organizing my calendar to handling client communication, she brought structure and professionalism into my daily workflow. Because of her support, I was able to focus more on scaling my online boutique and increased my monthly sales by almost 35% within three months.”</p>
+                        <p class="font-bold uppercase tracking-widest text-forest">— Camille Reyes, Luna & Co. Boutique</p>
+                    </div>
+                    <div class="bg-white p-8 border border-forest/10 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-2 italic text-sm leading-relaxed">
+                        <p class="mb-6">“Working with Tara was one of the best decisions for my business. She helped streamline my scheduling, presentations, and customer inquiries with incredible attention to detail. Her proactive support saved me at least 15 hours every week and helped improve client retention for my wellness brand.”</p>
+                        <p class="font-bold uppercase tracking-widest text-forest">— Daniel Cruz, Elevate Wellness Studio</p>
+                    </div>
+                    <div class="bg-white p-8 border border-forest/10 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-2 italic text-sm leading-relaxed">
+                        <p class="mb-6">“Tara’s communication skills and organization are exceptional. She helped manage my growing e-commerce shop, coordinated tasks efficiently, and made my operations feel seamless. With her assistance, our customer response time improved dramatically and our productivity doubled during peak season.”</p>
+                        <p class="font-bold uppercase tracking-widest text-forest">— Sophia Martinez, Glow Haus Beauty</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer id="contact" class="py-24 text-center bg-cream text-forest">
+            <h3 class="text-5xl font-bold mb-10 uppercase tracking-tighter">Let's Connect</h3>
+            <p class="mb-12 text-forest/60 uppercase tracking-widest text-sm">Your vision deserves an executive partner.</p>
+            <div class="space-y-6">
+                <p class="text-2xl font-light"><strong>taravillalongja.work@gmail.com</strong></p>
+                <a href="https://web.facebook.com/taravillalongja" class="text-mocha font-bold border-b-2 border-mocha hover:text-forest uppercase tracking-widest text-[10px]">View Professional Profile</a>
+            </div>
+            <p class="mt-24 text-[9px] text-forest/40 uppercase tracking-[0.3em]">&copy; 2026 Tara Loren Villalongja. Executive Strategy & Communications.</p>
+        </footer>
+    </main>
+</body>
+</html>
